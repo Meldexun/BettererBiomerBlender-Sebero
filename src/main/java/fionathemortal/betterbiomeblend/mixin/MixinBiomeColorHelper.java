@@ -1,6 +1,6 @@
-package michaelsebero.betterbiomeblend.mixin;
+package fionathemortal.betterbiomeblend.mixin;
 
-import michaelsebero.betterbiomeblend.client.*;
+import fionathemortal.betterbiomeblend.client.*;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.biome.BiomeColorHelper;

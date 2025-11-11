@@ -1,4 +1,4 @@
-package michaelsebero.betterbiomeblend.client.optifine;
+package fionathemortal.betterbiomeblend.client.optifine;
 
 import net.minecraft.world.ChunkCache;
 import net.minecraft.world.IBlockAccess;

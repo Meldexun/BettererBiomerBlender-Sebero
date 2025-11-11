@@ -1,6 +1,6 @@
 {
     "required": true,
-    "package": "michaelsebero.betterbiomeblend.mixin",
+    "package": "fionathemortal.betterbiomeblend.mixin",
     "refmap": "mixins.betterbiomeblend.refmap.json",
     "compatibilityLevel": "JAVA_8",
     "target": "@env(DEFAULT)",

@@ -1,8 +1,8 @@
-package michaelsebero.betterbiomeblend.config;
+package fionathemortal.betterbiomeblend.config;
 
-import michaelsebero.betterbiomeblend.BetterBiomeBlend;
-import michaelsebero.betterbiomeblend.client.BiomeColor;
-import michaelsebero.betterbiomeblend.client.handler.ClientEventHandler;
+import fionathemortal.betterbiomeblend.BetterBiomeBlend;
+import fionathemortal.betterbiomeblend.client.BiomeColor;
+import fionathemortal.betterbiomeblend.client.handler.ClientEventHandler;
 import net.minecraftforge.common.config.Config;
 import net.minecraftforge.common.config.ConfigManager;
 import net.minecraftforge.fml.client.event.ConfigChangedEvent;

@@ -1,4 +1,4 @@
-package michaelsebero.betterbiomeblend.client;
+package fionathemortal.betterbiomeblend.client;
 
 import net.minecraft.world.biome.BiomeColorHelper;
 

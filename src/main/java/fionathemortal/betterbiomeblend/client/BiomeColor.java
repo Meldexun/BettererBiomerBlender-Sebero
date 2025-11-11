@@ -1,8 +1,8 @@
-package michaelsebero.betterbiomeblend.client;
+package fionathemortal.betterbiomeblend.client;
 
-import michaelsebero.betterbiomeblend.client.handler.ClientEventHandler;
-import michaelsebero.betterbiomeblend.client.optifine.OptifineCompatibility;
-import michaelsebero.betterbiomeblend.config.BetterBiomeBlendConfig;
+import fionathemortal.betterbiomeblend.client.handler.ClientEventHandler;
+import fionathemortal.betterbiomeblend.client.optifine.OptifineCompatibility;
+import fionathemortal.betterbiomeblend.config.BetterBiomeBlendConfig;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.ChunkCache;
 import net.minecraft.world.IBlockAccess;

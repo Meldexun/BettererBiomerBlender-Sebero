@@ -1,9 +1,9 @@
-package michaelsebero.betterbiomeblend.mixin.optifine;
+package fionathemortal.betterbiomeblend.mixin.optifine;
 
-import michaelsebero.betterbiomeblend.client.BiomeColor;
-import michaelsebero.betterbiomeblend.client.ColorChunk;
-import michaelsebero.betterbiomeblend.client.ColorChunkCache;
-import michaelsebero.betterbiomeblend.client.optifine.OptifineProxy;
+import fionathemortal.betterbiomeblend.client.BiomeColor;
+import fionathemortal.betterbiomeblend.client.ColorChunk;
+import fionathemortal.betterbiomeblend.client.ColorChunkCache;
+import fionathemortal.betterbiomeblend.client.optifine.OptifineProxy;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.IBlockAccess;

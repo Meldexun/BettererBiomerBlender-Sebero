@@ -1,7 +1,7 @@
-package michaelsebero.betterbiomeblend.client.handler;
+package fionathemortal.betterbiomeblend.client.handler;
 
-import michaelsebero.betterbiomeblend.client.BiomeColor;
-import michaelsebero.betterbiomeblend.client.ColorChunkCache;
+import fionathemortal.betterbiomeblend.client.BiomeColor;
+import fionathemortal.betterbiomeblend.client.ColorChunkCache;
 import net.minecraft.world.World;
 import net.minecraft.world.chunk.Chunk;
 import net.minecraftforge.event.world.ChunkEvent;

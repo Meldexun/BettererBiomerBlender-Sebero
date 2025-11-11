@@ -1,4 +1,4 @@
-package michaelsebero.betterbiomeblend;
+package fionathemortal.betterbiomeblend;
 
 import net.minecraftforge.fml.relauncher.IFMLLoadingPlugin;
 import org.spongepowered.asm.launch.MixinBootstrap;

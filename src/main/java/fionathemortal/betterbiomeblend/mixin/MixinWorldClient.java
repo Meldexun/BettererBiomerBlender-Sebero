@@ -1,8 +1,8 @@
-package michaelsebero.betterbiomeblend.mixin;
+package fionathemortal.betterbiomeblend.mixin;
 
-import michaelsebero.betterbiomeblend.client.ColorChunk;
-import michaelsebero.betterbiomeblend.client.ColorChunkCache;
-import michaelsebero.betterbiomeblend.client.ColorChunkCacheProvider;
+import fionathemortal.betterbiomeblend.client.ColorChunk;
+import fionathemortal.betterbiomeblend.client.ColorChunkCache;
+import fionathemortal.betterbiomeblend.client.ColorChunkCacheProvider;
 import net.minecraft.client.multiplayer.WorldClient;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
